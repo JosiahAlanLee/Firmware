@@ -29,6 +29,8 @@ Start with **Via**, for which the owner reports a development plate and approxim
 
 The next deliverable would be one buildable, documented experiment with a matching control map and an explicit stock-firmware restore procedure.
 
+A deterministic host-side Via resource-bank prototype, proposed control map, Rack audition protocol, and calibration/restore runbook are now in [via/](via/README.md). It is not a flashable image or an upstream resource converter.
+
 ## Related work
 
 - [DSP_Emulation](https://github.com/JosiahAlanLee/DSP_Emulation): reference implementations and musical ideas to evaluate for embedded targets.
